@@ -36,8 +36,3 @@ analysis/                     # top-50 figure, CSV, summary, input checksums
 ```
 
 The project deliberately keeps both generated input files and calculation results under each method's `zzz.scripts/`, as specified for this experiment. Large results are ignored by Git; archive separately when publishing scientific results. Reruns refuse to overwrite existing generated input files or completed molecules.
-
-## Interpretation
-
-FMS is minimized: lower indicates better pharmacophore agreement. Grid + FMS is a combined ranking criterion, so the top 50 selected by Descriptor Score are not necessarily the top 50 by FMS alone. Examine the individual score components as well as their sum. Validate DOCK6 compilation and FMS tags before using the results in a publication.
-# FMS_DRef_WRef_9Anchors
