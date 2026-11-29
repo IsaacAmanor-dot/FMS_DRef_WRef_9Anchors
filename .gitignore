@@ -5,3 +5,12 @@ analysis/
 002_Denovo.*.err
 __pycache__/
 *.pyc
+
+inputs/
+DRef/zzz.scripts/results/
+WRef/zzz.scripts/results/
+DRef/zzz.scripts/dn_generic.in
+WRef/zzz.scripts/dn_generic.in
+DRef/zzz.scripts/rescore_grid_fms.in
+WRef/zzz.scripts/rescore_grid_fms.in
+dock6_executable.sha256

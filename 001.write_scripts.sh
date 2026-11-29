@@ -3,7 +3,11 @@ set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/000.config.sh"
 
 [[ -x "$DOCK_BIN" ]] || { echo "Missing executable: $DOCK_BIN" >&2; exit 1; }
-for file in "$SCAFFOLD" "$LINKER" "$SIDECHAIN" "$TORENV" \
+[[ -f "$SCAFFOLD" ]] || {
+    echo "Missing scaffold library: $SCAFFOLD" >&2
+    exit 1
+}
+for file in "$LINKER" "$SIDECHAIN" "$TORENV" \
     "$REFERENCE" "$SPHERES" "${GRID_PREFIX}.bmp" "${GRID_PREFIX}.nrg" \
     "$PARAM_DIR/vdw_de_novo.defn" "$PARAM_DIR/flex.defn" "$PARAM_DIR/flex_drive.tbl"; do
     [[ -s "$file" ]] || { echo "Missing required input: $file" >&2; exit 1; }

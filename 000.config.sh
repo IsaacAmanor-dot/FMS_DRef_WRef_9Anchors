@@ -4,8 +4,8 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 
 # Paths are relative to the repository root; provide your own input files.
-DOCK_BIN_REL="../dock6_dev/bin/dock6"
-PARAM_DIR_REL="../dock6_dev/parameters"
+DOCK_BIN_REL="../../dock6_dev/bin/dock6"
+PARAM_DIR_REL="../../dock6_dev/parameters"
 INPUT_DIR_REL="inputs"
 SCAFFOLD_REL="inputs/2GQG_focused_fraglib_scaffold.mol2"
 LINKER_REL="inputs/2GQG_focused_fraglib_linker.mol2"
