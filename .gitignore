@@ -1,0 +1,7 @@
+DRef/zzz.scripts/results/
+WRef/zzz.scripts/results/
+analysis/
+002_Denovo.*.out
+002_Denovo.*.err
+__pycache__/
+*.pyc
